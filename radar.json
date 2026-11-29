@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-11-28T19:43:13.786328+00:00",
+  "updated_at": "2026-11-29T06:24:09.339497+00:00",
   "status": "partial",
-  "candidates": [],
+  "candidates": [
+    {
+      "market": "Spot",
+      "symbol": "LINKUSDT",
+      "width_pct": 3.187,
+      "volume_ratio": 1.629,
+      "distance_to_resistance_pct": -0.924,
+      "volume_usdt_24h": 9319762.17,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    }
+  ],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -9,8 +19,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 31,
-      "candidates": 0,
+      "scanned": 35,
+      "candidates": 1,
       "failed_symbols": 0,
       "failure_details": []
     },
