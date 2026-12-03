@@ -1,23 +1,32 @@
 {
-  "updated_at": "2026-12-02T01:40:01.143975+00:00",
+  "updated_at": "2026-12-03T06:37:24.822342+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "TQQQBUSDT",
-      "width_pct": 6.018,
-      "volume_ratio": 4.325,
-      "distance_to_resistance_pct": 0.749,
-      "volume_usdt_24h": 6044783.82,
+      "symbol": "RWUSDUSDT",
+      "width_pct": 0.02,
+      "volume_ratio": 7.126,
+      "distance_to_resistance_pct": 0.0,
+      "volume_usdt_24h": 30046734.43,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "MUBUSDT",
-      "width_pct": 7.006,
-      "volume_ratio": 2.717,
-      "distance_to_resistance_pct": 1.284,
-      "volume_usdt_24h": 16641332.97,
+      "symbol": "SPCXBUSDT",
+      "width_pct": 4.793,
+      "volume_ratio": 2.904,
+      "distance_to_resistance_pct": 1.146,
+      "volume_usdt_24h": 14121129.91,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "UUSDT",
+      "width_pct": 0.03,
+      "volume_ratio": 1.587,
+      "distance_to_resistance_pct": 0.01,
+      "volume_usdt_24h": 19205925.64,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -27,11 +36,13 @@
   "risk_filters_verified": false,
   "markets": {
     "Spot": {
-      "status": "ok",
-      "scanned": 54,
-      "candidates": 2,
-      "failed_symbols": 0,
-      "failure_details": []
+      "status": "partial",
+      "scanned": 53,
+      "candidates": 3,
+      "failed_symbols": 1,
+      "failure_details": [
+        "Spot MONUSDT: yetersiz mum (21/73)"
+      ]
     },
     "Futures": {
       "status": "error",
