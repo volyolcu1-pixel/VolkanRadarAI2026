@@ -1,26 +1,7 @@
 {
-  "updated_at": "2026-12-04T20:29:44.684775+00:00",
+  "updated_at": "2026-12-05T06:46:49.142207+00:00",
   "status": "partial",
-  "candidates": [
-    {
-      "market": "Spot",
-      "symbol": "PAXGUSDT",
-      "width_pct": 4.371,
-      "volume_ratio": 1.957,
-      "distance_to_resistance_pct": -0.228,
-      "volume_usdt_24h": 21951746.42,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "ARBUSDT",
-      "width_pct": 8.121,
-      "volume_ratio": 1.922,
-      "distance_to_resistance_pct": 1.614,
-      "volume_usdt_24h": 12490968.91,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    }
-  ],
+  "candidates": [],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -28,11 +9,11 @@
   "markets": {
     "Spot": {
       "status": "partial",
-      "scanned": 58,
-      "candidates": 2,
+      "scanned": 31,
+      "candidates": 0,
       "failed_symbols": 1,
       "failure_details": [
-        "Spot MONUSDT: yetersiz mum (59/73)"
+        "Spot MONUSDT: yetersiz mum (69/73)"
       ]
     },
     "Futures": {
