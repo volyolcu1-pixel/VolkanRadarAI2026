@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-07T07:03:36.569226+00:00",
+  "updated_at": "2026-12-08T01:34:01.096801+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "UUSDT",
-      "width_pct": 0.05,
-      "volume_ratio": 1.898,
-      "distance_to_resistance_pct": 0.01,
-      "volume_usdt_24h": 25688778.18,
+      "symbol": "PAXGUSDT",
+      "width_pct": 1.422,
+      "volume_ratio": 2.034,
+      "distance_to_resistance_pct": 0.906,
+      "volume_usdt_24h": 19735516.17,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -19,7 +19,7 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 53,
+      "scanned": 57,
       "candidates": 1,
       "failed_symbols": 0,
       "failure_details": []
