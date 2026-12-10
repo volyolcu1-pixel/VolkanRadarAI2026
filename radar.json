@@ -1,59 +1,23 @@
 {
-  "updated_at": "2026-12-09T20:14:46.604970+00:00",
+  "updated_at": "2026-12-10T13:43:21.092825+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
       "symbol": "UUSDT",
-      "width_pct": 0.07,
-      "volume_ratio": 3.135,
-      "distance_to_resistance_pct": 0.06,
-      "volume_usdt_24h": 41679741.33,
+      "width_pct": 0.05,
+      "volume_ratio": 2.546,
+      "distance_to_resistance_pct": 0.03,
+      "volume_usdt_24h": 64665940.8,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "PAXGUSDT",
-      "width_pct": 2.541,
-      "volume_ratio": 2.12,
-      "distance_to_resistance_pct": 0.62,
-      "volume_usdt_24h": 13884805.0,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "QQQBUSDT",
-      "width_pct": 2.018,
-      "volume_ratio": 2.094,
-      "distance_to_resistance_pct": 0.787,
-      "volume_usdt_24h": 5027488.67,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "XAUTUSDT",
-      "width_pct": 2.548,
-      "volume_ratio": 2.076,
-      "distance_to_resistance_pct": 0.692,
-      "volume_usdt_24h": 24184582.05,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "TRXUSDT",
-      "width_pct": 1.621,
-      "volume_ratio": 1.729,
-      "distance_to_resistance_pct": 0.331,
-      "volume_usdt_24h": 23567898.37,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "SPCXBUSDT",
-      "width_pct": 6.232,
-      "volume_ratio": 1.729,
-      "distance_to_resistance_pct": 0.767,
-      "volume_usdt_24h": 27554662.71,
+      "symbol": "HYPEUSDT",
+      "width_pct": 5.552,
+      "volume_ratio": 1.515,
+      "distance_to_resistance_pct": 1.631,
+      "volume_usdt_24h": 42389754.49,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -64,8 +28,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 53,
-      "candidates": 6,
+      "scanned": 60,
+      "candidates": 2,
       "failed_symbols": 0,
       "failure_details": []
     },
