@@ -1,26 +1,7 @@
 {
-  "updated_at": "2026-12-10T13:43:21.092825+00:00",
+  "updated_at": "2026-12-11T08:59:49.091309+00:00",
   "status": "partial",
-  "candidates": [
-    {
-      "market": "Spot",
-      "symbol": "UUSDT",
-      "width_pct": 0.05,
-      "volume_ratio": 2.546,
-      "distance_to_resistance_pct": 0.03,
-      "volume_usdt_24h": 64665940.8,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "HYPEUSDT",
-      "width_pct": 5.552,
-      "volume_ratio": 1.515,
-      "distance_to_resistance_pct": 1.631,
-      "volume_usdt_24h": 42389754.49,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    }
-  ],
+  "candidates": [],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -28,8 +9,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 60,
-      "candidates": 2,
+      "scanned": 50,
+      "candidates": 0,
       "failed_symbols": 0,
       "failure_details": []
     },
