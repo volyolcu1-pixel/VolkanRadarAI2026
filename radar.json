@@ -1,18 +1,30 @@
 {
-  "updated_at": "2026-12-12T05:28:03.948278+00:00",
+  "updated_at": "2026-12-12T21:48:13.392480+00:00",
   "status": "partial",
-  "candidates": [],
+  "candidates": [
+    {
+      "market": "Spot",
+      "symbol": "SUIUSDT",
+      "width_pct": 2.829,
+      "volume_ratio": 1.601,
+      "distance_to_resistance_pct": 1.746,
+      "volume_usdt_24h": 8194664.62,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    }
+  ],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
   "risk_filters_verified": false,
   "markets": {
     "Spot": {
-      "status": "ok",
-      "scanned": 46,
-      "candidates": 0,
-      "failed_symbols": 0,
-      "failure_details": []
+      "status": "partial",
+      "scanned": 36,
+      "candidates": 1,
+      "failed_symbols": 1,
+      "failure_details": [
+        "Spot PREDICTUSDT: yetersiz mum (36/73)"
+      ]
     },
     "Futures": {
       "status": "error",
