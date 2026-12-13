@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12T21:48:13.392480+00:00",
+  "updated_at": "2026-12-13T12:24:57.907407+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "SUIUSDT",
-      "width_pct": 2.829,
-      "volume_ratio": 1.601,
-      "distance_to_resistance_pct": 1.746,
-      "volume_usdt_24h": 8194664.62,
+      "symbol": "WLDUSDT",
+      "width_pct": 5.649,
+      "volume_ratio": 1.731,
+      "distance_to_resistance_pct": 1.522,
+      "volume_usdt_24h": 5369509.44,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -19,11 +19,11 @@
   "markets": {
     "Spot": {
       "status": "partial",
-      "scanned": 36,
+      "scanned": 37,
       "candidates": 1,
       "failed_symbols": 1,
       "failure_details": [
-        "Spot PREDICTUSDT: yetersiz mum (36/73)"
+        "Spot PREDICTUSDT: yetersiz mum (51/73)"
       ]
     },
     "Futures": {
