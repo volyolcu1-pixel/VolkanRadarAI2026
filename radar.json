@@ -1,14 +1,50 @@
 {
-  "updated_at": "2026-12-13T12:24:57.907407+00:00",
+  "updated_at": "2026-12-14T07:29:41.334759+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "WLDUSDT",
-      "width_pct": 5.649,
-      "volume_ratio": 1.731,
-      "distance_to_resistance_pct": 1.522,
-      "volume_usdt_24h": 5369509.44,
+      "symbol": "GOOGLBUSDT",
+      "width_pct": 0.744,
+      "volume_ratio": 17.598,
+      "distance_to_resistance_pct": 0.158,
+      "volume_usdt_24h": 5823197.79,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "EWYBUSDT",
+      "width_pct": 2.26,
+      "volume_ratio": 10.89,
+      "distance_to_resistance_pct": 1.743,
+      "volume_usdt_24h": 8615067.77,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "NVDABUSDT",
+      "width_pct": 2.349,
+      "volume_ratio": 8.626,
+      "distance_to_resistance_pct": 0.905,
+      "volume_usdt_24h": 30556701.34,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "TRUMPUSDT",
+      "width_pct": 7.532,
+      "volume_ratio": 2.525,
+      "distance_to_resistance_pct": 0.0,
+      "volume_usdt_24h": 6323002.07,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "SUIUSDT",
+      "width_pct": 3.348,
+      "volume_ratio": 2.032,
+      "distance_to_resistance_pct": 1.571,
+      "volume_usdt_24h": 7470880.67,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -18,13 +54,11 @@
   "risk_filters_verified": false,
   "markets": {
     "Spot": {
-      "status": "partial",
+      "status": "ok",
       "scanned": 37,
-      "candidates": 1,
-      "failed_symbols": 1,
-      "failure_details": [
-        "Spot PREDICTUSDT: yetersiz mum (51/73)"
-      ]
+      "candidates": 5,
+      "failed_symbols": 0,
+      "failure_details": []
     },
     "Futures": {
       "status": "error",
