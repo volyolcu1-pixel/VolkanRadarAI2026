@@ -1,50 +1,59 @@
 {
-  "updated_at": "2026-12-14T07:29:41.334759+00:00",
+  "updated_at": "2026-12-15T09:45:31.412886+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "GOOGLBUSDT",
-      "width_pct": 0.744,
-      "volume_ratio": 17.598,
-      "distance_to_resistance_pct": 0.158,
-      "volume_usdt_24h": 5823197.79,
+      "symbol": "RWUSDUSDT",
+      "width_pct": 0.02,
+      "volume_ratio": 5.416,
+      "distance_to_resistance_pct": 0.01,
+      "volume_usdt_24h": 9817833.95,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "EWYBUSDT",
-      "width_pct": 2.26,
-      "volume_ratio": 10.89,
-      "distance_to_resistance_pct": 1.743,
-      "volume_usdt_24h": 8615067.77,
+      "symbol": "UUSDT",
+      "width_pct": 0.04,
+      "volume_ratio": 2.429,
+      "distance_to_resistance_pct": 0.02,
+      "volume_usdt_24h": 38017807.27,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "NVDABUSDT",
-      "width_pct": 2.349,
-      "volume_ratio": 8.626,
-      "distance_to_resistance_pct": 0.905,
-      "volume_usdt_24h": 30556701.34,
+      "symbol": "SPCXBUSDT",
+      "width_pct": 3.627,
+      "volume_ratio": 2.263,
+      "distance_to_resistance_pct": 1.445,
+      "volume_usdt_24h": 14672683.03,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "TRUMPUSDT",
-      "width_pct": 7.532,
-      "volume_ratio": 2.525,
-      "distance_to_resistance_pct": 0.0,
-      "volume_usdt_24h": 6323002.07,
+      "symbol": "TRXUSDT",
+      "width_pct": 1.153,
+      "volume_ratio": 1.947,
+      "distance_to_resistance_pct": 0.787,
+      "volume_usdt_24h": 27534034.56,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "SUIUSDT",
-      "width_pct": 3.348,
-      "volume_ratio": 2.032,
-      "distance_to_resistance_pct": 1.571,
-      "volume_usdt_24h": 7470880.67,
+      "symbol": "PAXGUSDT",
+      "width_pct": 1.7,
+      "volume_ratio": 1.547,
+      "distance_to_resistance_pct": 0.436,
+      "volume_usdt_24h": 14676633.82,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "XAUTUSDT",
+      "width_pct": 1.693,
+      "volume_ratio": 1.521,
+      "distance_to_resistance_pct": 0.447,
+      "volume_usdt_24h": 17751715.34,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -55,8 +64,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 37,
-      "candidates": 5,
+      "scanned": 55,
+      "candidates": 6,
       "failed_symbols": 0,
       "failure_details": []
     },
