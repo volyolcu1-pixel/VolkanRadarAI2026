@@ -1,59 +1,23 @@
 {
-  "updated_at": "2026-12-15T09:45:31.412886+00:00",
+  "updated_at": "2026-12-16T05:42:30.919411+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
       "symbol": "RWUSDUSDT",
-      "width_pct": 0.02,
-      "volume_ratio": 5.416,
-      "distance_to_resistance_pct": 0.01,
-      "volume_usdt_24h": 9817833.95,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "UUSDT",
-      "width_pct": 0.04,
-      "volume_ratio": 2.429,
+      "width_pct": 0.03,
+      "volume_ratio": 2.575,
       "distance_to_resistance_pct": 0.02,
-      "volume_usdt_24h": 38017807.27,
+      "volume_usdt_24h": 15771378.5,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "SPCXBUSDT",
-      "width_pct": 3.627,
-      "volume_ratio": 2.263,
-      "distance_to_resistance_pct": 1.445,
-      "volume_usdt_24h": 14672683.03,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "TRXUSDT",
-      "width_pct": 1.153,
-      "volume_ratio": 1.947,
-      "distance_to_resistance_pct": 0.787,
-      "volume_usdt_24h": 27534034.56,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "PAXGUSDT",
-      "width_pct": 1.7,
-      "volume_ratio": 1.547,
-      "distance_to_resistance_pct": 0.436,
-      "volume_usdt_24h": 14676633.82,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "XAUTUSDT",
-      "width_pct": 1.693,
-      "volume_ratio": 1.521,
-      "distance_to_resistance_pct": 0.447,
-      "volume_usdt_24h": 17751715.34,
+      "symbol": "QQQBUSDT",
+      "width_pct": 2.808,
+      "volume_ratio": 1.65,
+      "distance_to_resistance_pct": 0.924,
+      "volume_usdt_24h": 5861548.79,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -64,8 +28,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 55,
-      "candidates": 6,
+      "scanned": 59,
+      "candidates": 2,
       "failed_symbols": 0,
       "failure_details": []
     },
