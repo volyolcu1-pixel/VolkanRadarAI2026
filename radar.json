@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026-12-16T16:52:31.404097+00:00",
+  "updated_at": "2026-12-16T23:51:46.768007+00:00",
   "status": "partial",
-  "candidates": [
-    {
-      "market": "Spot",
-      "symbol": "DRAMBUSDT",
-      "width_pct": 7.136,
-      "volume_ratio": 8.68,
-      "distance_to_resistance_pct": 1.668,
-      "volume_usdt_24h": 6617801.85,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "RWUSDUSDT",
-      "width_pct": 0.03,
-      "volume_ratio": 4.228,
-      "distance_to_resistance_pct": 0.03,
-      "volume_usdt_24h": 19819428.74,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "EWYBUSDT",
-      "width_pct": 4.787,
-      "volume_ratio": 2.654,
-      "distance_to_resistance_pct": 1.452,
-      "volume_usdt_24h": 5854878.71,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    }
-  ],
+  "candidates": [],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -37,8 +9,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 51,
-      "candidates": 3,
+      "scanned": 45,
+      "candidates": 0,
       "failed_symbols": 0,
       "failure_details": []
     },
