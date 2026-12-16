@@ -1,23 +1,32 @@
 {
-  "updated_at": "2026-12-16T05:42:30.919411+00:00",
+  "updated_at": "2026-12-16T16:52:31.404097+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "RWUSDUSDT",
-      "width_pct": 0.03,
-      "volume_ratio": 2.575,
-      "distance_to_resistance_pct": 0.02,
-      "volume_usdt_24h": 15771378.5,
+      "symbol": "DRAMBUSDT",
+      "width_pct": 7.136,
+      "volume_ratio": 8.68,
+      "distance_to_resistance_pct": 1.668,
+      "volume_usdt_24h": 6617801.85,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "QQQBUSDT",
-      "width_pct": 2.808,
-      "volume_ratio": 1.65,
-      "distance_to_resistance_pct": 0.924,
-      "volume_usdt_24h": 5861548.79,
+      "symbol": "RWUSDUSDT",
+      "width_pct": 0.03,
+      "volume_ratio": 4.228,
+      "distance_to_resistance_pct": 0.03,
+      "volume_usdt_24h": 19819428.74,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "EWYBUSDT",
+      "width_pct": 4.787,
+      "volume_ratio": 2.654,
+      "distance_to_resistance_pct": 1.452,
+      "volume_usdt_24h": 5854878.71,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -28,8 +37,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 59,
-      "candidates": 2,
+      "scanned": 51,
+      "candidates": 3,
       "failed_symbols": 0,
       "failure_details": []
     },
