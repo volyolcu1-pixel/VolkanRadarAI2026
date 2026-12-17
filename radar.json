@@ -1,50 +1,23 @@
 {
-  "updated_at": "2026-12-17T12:38:19.584744+00:00",
+  "updated_at": "2026-12-17T21:53:51.745526+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "BCHUSDT",
-      "width_pct": 7.43,
-      "volume_ratio": 2.36,
-      "distance_to_resistance_pct": 1.232,
-      "volume_usdt_24h": 8687311.1,
+      "symbol": "XRPUSDT",
+      "width_pct": 8.264,
+      "volume_ratio": 2.418,
+      "distance_to_resistance_pct": -0.702,
+      "volume_usdt_24h": 108678581.41,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "BNBUSDT",
-      "width_pct": 4.897,
-      "volume_ratio": 1.763,
-      "distance_to_resistance_pct": 0.091,
-      "volume_usdt_24h": 60260748.93,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "ADAUSDT",
-      "width_pct": 9.62,
-      "volume_ratio": 1.709,
-      "distance_to_resistance_pct": -0.703,
-      "volume_usdt_24h": 19831582.26,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "ETHUSDT",
-      "width_pct": 9.624,
-      "volume_ratio": 1.701,
-      "distance_to_resistance_pct": -0.478,
-      "volume_usdt_24h": 581749839.31,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "SUIUSDT",
-      "width_pct": 9.536,
-      "volume_ratio": 1.619,
-      "distance_to_resistance_pct": 0.018,
-      "volume_usdt_24h": 15834454.32,
+      "symbol": "UUSDT",
+      "width_pct": 0.059,
+      "volume_ratio": 2.405,
+      "distance_to_resistance_pct": 0.043,
+      "volume_usdt_24h": 35730986.62,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -56,7 +29,7 @@
     "Spot": {
       "status": "ok",
       "scanned": 41,
-      "candidates": 5,
+      "candidates": 2,
       "failed_symbols": 0,
       "failure_details": []
     },
