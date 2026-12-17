@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-16T23:51:46.768007+00:00",
+  "updated_at": "2026-12-17T05:08:12.931133+00:00",
   "status": "partial",
-  "candidates": [],
+  "candidates": [
+    {
+      "market": "Spot",
+      "symbol": "PEPEUSDT",
+      "width_pct": 9.259,
+      "volume_ratio": 1.98,
+      "distance_to_resistance_pct": 1.047,
+      "volume_usdt_24h": 38010540.32,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "AAVEUSDT",
+      "width_pct": 8.355,
+      "volume_ratio": 1.92,
+      "distance_to_resistance_pct": 0.532,
+      "volume_usdt_24h": 11956819.73,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "HYPEUSDT",
+      "width_pct": 8.975,
+      "volume_ratio": 1.764,
+      "distance_to_resistance_pct": 1.39,
+      "volume_usdt_24h": 45163644.91,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    }
+  ],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -9,8 +37,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 45,
-      "candidates": 0,
+      "scanned": 47,
+      "candidates": 3,
       "failed_symbols": 0,
       "failure_details": []
     },
