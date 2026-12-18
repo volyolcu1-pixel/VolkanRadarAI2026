@@ -1,23 +1,50 @@
 {
-  "updated_at": "2026-12-18T12:14:06.933440+00:00",
+  "updated_at": "2026-12-18T21:42:27.653148+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "UUSDT",
-      "width_pct": 0.061,
-      "volume_ratio": 3.296,
-      "distance_to_resistance_pct": 0.042,
-      "volume_usdt_24h": 54182844.05,
+      "symbol": "ONDOUSDT",
+      "width_pct": 6.83,
+      "volume_ratio": 3.408,
+      "distance_to_resistance_pct": 0.414,
+      "volume_usdt_24h": 6867490.23,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "ALGOUSDT",
-      "width_pct": 7.524,
-      "volume_ratio": 1.536,
-      "distance_to_resistance_pct": 0.943,
-      "volume_usdt_24h": 6616493.98,
+      "symbol": "RWUSDUSDT",
+      "width_pct": 0.06,
+      "volume_ratio": 2.897,
+      "distance_to_resistance_pct": 0.06,
+      "volume_usdt_24h": 14398819.11,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "UNIUSDT",
+      "width_pct": 7.685,
+      "volume_ratio": 2.177,
+      "distance_to_resistance_pct": -0.991,
+      "volume_usdt_24h": 16468712.22,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "SPCXBUSDT",
+      "width_pct": 4.27,
+      "volume_ratio": 1.895,
+      "distance_to_resistance_pct": -0.11,
+      "volume_usdt_24h": 9117578.09,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "SOLUSDT",
+      "width_pct": 6.105,
+      "volume_ratio": 1.711,
+      "distance_to_resistance_pct": 1.427,
+      "volume_usdt_24h": 178714609.08,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -28,8 +55,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 44,
-      "candidates": 2,
+      "scanned": 49,
+      "candidates": 5,
       "failed_symbols": 0,
       "failure_details": []
     },
