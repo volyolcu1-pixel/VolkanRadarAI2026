@@ -1,7 +1,26 @@
 {
-  "updated_at": "2026-12-18T04:35:39.800220+00:00",
+  "updated_at": "2026-12-18T12:14:06.933440+00:00",
   "status": "partial",
-  "candidates": [],
+  "candidates": [
+    {
+      "market": "Spot",
+      "symbol": "UUSDT",
+      "width_pct": 0.061,
+      "volume_ratio": 3.296,
+      "distance_to_resistance_pct": 0.042,
+      "volume_usdt_24h": 54182844.05,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "ALGOUSDT",
+      "width_pct": 7.524,
+      "volume_ratio": 1.536,
+      "distance_to_resistance_pct": 0.943,
+      "volume_usdt_24h": 6616493.98,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    }
+  ],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -9,8 +28,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 43,
-      "candidates": 0,
+      "scanned": 44,
+      "candidates": 2,
       "failed_symbols": 0,
       "failure_details": []
     },
