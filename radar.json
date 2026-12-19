@@ -1,26 +1,7 @@
 {
-  "updated_at": "2026-12-19T16:43:42.712231+00:00",
+  "updated_at": "2026-12-19T20:59:23.757523+00:00",
   "status": "partial",
-  "candidates": [
-    {
-      "market": "Spot",
-      "symbol": "UNIUSDT",
-      "width_pct": 8.97,
-      "volume_ratio": 2.144,
-      "distance_to_resistance_pct": 0.311,
-      "volume_usdt_24h": 29369585.43,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "FETUSDT",
-      "width_pct": 6.938,
-      "volume_ratio": 1.747,
-      "distance_to_resistance_pct": 1.838,
-      "volume_usdt_24h": 12487781.84,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    }
-  ],
+  "candidates": [],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -28,8 +9,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 39,
-      "candidates": 2,
+      "scanned": 38,
+      "candidates": 0,
       "failed_symbols": 0,
       "failure_details": []
     },
