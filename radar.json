@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026-12-19T11:40:29.174102+00:00",
+  "updated_at": "2026-12-19T16:43:42.712231+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "UUSDT",
-      "width_pct": 0.077,
-      "volume_ratio": 1.853,
-      "distance_to_resistance_pct": 0.056,
-      "volume_usdt_24h": 48289374.5,
+      "symbol": "UNIUSDT",
+      "width_pct": 8.97,
+      "volume_ratio": 2.144,
+      "distance_to_resistance_pct": 0.311,
+      "volume_usdt_24h": 29369585.43,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "FETUSDT",
+      "width_pct": 6.938,
+      "volume_ratio": 1.747,
+      "distance_to_resistance_pct": 1.838,
+      "volume_usdt_24h": 12487781.84,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -19,8 +28,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 42,
-      "candidates": 1,
+      "scanned": 39,
+      "candidates": 2,
       "failed_symbols": 0,
       "failure_details": []
     },
