@@ -1,41 +1,14 @@
 {
-  "updated_at": "2026-12-19T04:28:45.778820+00:00",
+  "updated_at": "2026-12-19T11:40:29.174102+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "BNBUSDT",
-      "width_pct": 5.908,
-      "volume_ratio": 2.083,
-      "distance_to_resistance_pct": 0.638,
-      "volume_usdt_24h": 55928358.23,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "SOLUSDT",
-      "width_pct": 8.872,
-      "volume_ratio": 1.629,
-      "distance_to_resistance_pct": 0.2,
-      "volume_usdt_24h": 218272768.04,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "HBARUSDT",
-      "width_pct": 5.712,
-      "volume_ratio": 1.591,
-      "distance_to_resistance_pct": 1.004,
-      "volume_usdt_24h": 7714062.36,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "NEARUSDT",
-      "width_pct": 9.233,
-      "volume_ratio": 1.587,
-      "distance_to_resistance_pct": 0.612,
-      "volume_usdt_24h": 33243941.73,
+      "symbol": "UUSDT",
+      "width_pct": 0.077,
+      "volume_ratio": 1.853,
+      "distance_to_resistance_pct": 0.056,
+      "volume_usdt_24h": 48289374.5,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -46,8 +19,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 48,
-      "candidates": 4,
+      "scanned": 42,
+      "candidates": 1,
       "failed_symbols": 0,
       "failure_details": []
     },
