@@ -1,50 +1,41 @@
 {
-  "updated_at": "2026-12-18T21:42:27.653148+00:00",
+  "updated_at": "2026-12-19T04:28:45.778820+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "ONDOUSDT",
-      "width_pct": 6.83,
-      "volume_ratio": 3.408,
-      "distance_to_resistance_pct": 0.414,
-      "volume_usdt_24h": 6867490.23,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "RWUSDUSDT",
-      "width_pct": 0.06,
-      "volume_ratio": 2.897,
-      "distance_to_resistance_pct": 0.06,
-      "volume_usdt_24h": 14398819.11,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "UNIUSDT",
-      "width_pct": 7.685,
-      "volume_ratio": 2.177,
-      "distance_to_resistance_pct": -0.991,
-      "volume_usdt_24h": 16468712.22,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "SPCXBUSDT",
-      "width_pct": 4.27,
-      "volume_ratio": 1.895,
-      "distance_to_resistance_pct": -0.11,
-      "volume_usdt_24h": 9117578.09,
+      "symbol": "BNBUSDT",
+      "width_pct": 5.908,
+      "volume_ratio": 2.083,
+      "distance_to_resistance_pct": 0.638,
+      "volume_usdt_24h": 55928358.23,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
       "symbol": "SOLUSDT",
-      "width_pct": 6.105,
-      "volume_ratio": 1.711,
-      "distance_to_resistance_pct": 1.427,
-      "volume_usdt_24h": 178714609.08,
+      "width_pct": 8.872,
+      "volume_ratio": 1.629,
+      "distance_to_resistance_pct": 0.2,
+      "volume_usdt_24h": 218272768.04,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "HBARUSDT",
+      "width_pct": 5.712,
+      "volume_ratio": 1.591,
+      "distance_to_resistance_pct": 1.004,
+      "volume_usdt_24h": 7714062.36,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "NEARUSDT",
+      "width_pct": 9.233,
+      "volume_ratio": 1.587,
+      "distance_to_resistance_pct": 0.612,
+      "volume_usdt_24h": 33243941.73,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -55,8 +46,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 49,
-      "candidates": 5,
+      "scanned": 48,
+      "candidates": 4,
       "failed_symbols": 0,
       "failure_details": []
     },
