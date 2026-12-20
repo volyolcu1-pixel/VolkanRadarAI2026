@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-12-20T11:48:20.039775+00:00",
+  "updated_at": "2026-12-20T17:00:14.515009+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
       "symbol": "TRXUSDT",
-      "width_pct": 0.995,
-      "volume_ratio": 1.67,
-      "distance_to_resistance_pct": 0.775,
-      "volume_usdt_24h": 13804993.64,
+      "width_pct": 1.282,
+      "volume_ratio": 2.086,
+      "distance_to_resistance_pct": 0.987,
+      "volume_usdt_24h": 16955142.45,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "LTCUSDT",
+      "width_pct": 4.485,
+      "volume_ratio": 1.523,
+      "distance_to_resistance_pct": 0.813,
+      "volume_usdt_24h": 13337884.27,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "UUSDT",
+      "width_pct": 0.03,
+      "volume_ratio": 1.521,
+      "distance_to_resistance_pct": 0.026,
+      "volume_usdt_24h": 22295671.51,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -19,8 +37,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 26,
-      "candidates": 1,
+      "scanned": 30,
+      "candidates": 3,
       "failed_symbols": 0,
       "failure_details": []
     },
