@@ -1,7 +1,44 @@
 {
-  "updated_at": "2026-12-20T21:15:26.785475+00:00",
+  "updated_at": "2026-12-21T04:42:46.735676+00:00",
   "status": "partial",
-  "candidates": [],
+  "candidates": [
+    {
+      "market": "Spot",
+      "symbol": "SOXLBUSDT",
+      "width_pct": 6.476,
+      "volume_ratio": 19.056,
+      "distance_to_resistance_pct": -0.246,
+      "volume_usdt_24h": 16039370.39,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "XAUTUSDT",
+      "width_pct": 1.161,
+      "volume_ratio": 7.872,
+      "distance_to_resistance_pct": 0.803,
+      "volume_usdt_24h": 6826424.3,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "NVDABUSDT",
+      "width_pct": 1.761,
+      "volume_ratio": 4.551,
+      "distance_to_resistance_pct": 0.149,
+      "volume_usdt_24h": 6383437.7,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "TRXUSDT",
+      "width_pct": 1.643,
+      "volume_ratio": 1.827,
+      "distance_to_resistance_pct": 1.305,
+      "volume_usdt_24h": 20962487.91,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    }
+  ],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -9,8 +46,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 30,
-      "candidates": 0,
+      "scanned": 33,
+      "candidates": 4,
       "failed_symbols": 0,
       "failure_details": []
     },
