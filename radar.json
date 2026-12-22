@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026-12-22T00:12:05.630979+00:00",
+  "updated_at": "2026-12-22T13:41:38.736363+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "SPCXBUSDT",
-      "width_pct": 3.768,
-      "volume_ratio": 3.517,
-      "distance_to_resistance_pct": 1.664,
-      "volume_usdt_24h": 6349181.93,
+      "symbol": "UUSDT",
+      "width_pct": 0.068,
+      "volume_ratio": 2.485,
+      "distance_to_resistance_pct": 0.03,
+      "volume_usdt_24h": 72894353.69,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "PAXGUSDT",
+      "width_pct": 1.86,
+      "volume_ratio": 2.4,
+      "distance_to_resistance_pct": 1.826,
+      "volume_usdt_24h": 5603034.34,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -19,8 +28,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 41,
-      "candidates": 1,
+      "scanned": 39,
+      "candidates": 2,
       "failed_symbols": 0,
       "failure_details": []
     },
