@@ -1,59 +1,14 @@
 {
-  "updated_at": "2026-12-21T14:36:34.055213+00:00",
+  "updated_at": "2026-12-22T00:12:05.630979+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "GOOGLBUSDT",
-      "width_pct": 3.625,
-      "volume_ratio": 7.324,
-      "distance_to_resistance_pct": 0.272,
-      "volume_usdt_24h": 7085899.1,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "NVDABUSDT",
-      "width_pct": 5.391,
-      "volume_ratio": 7.024,
-      "distance_to_resistance_pct": 1.969,
-      "volume_usdt_24h": 19589087.73,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "ANTBUSDT",
-      "width_pct": 2.686,
-      "volume_ratio": 4.556,
-      "distance_to_resistance_pct": 0.98,
-      "volume_usdt_24h": 9816328.23,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "PAXGUSDT",
-      "width_pct": 1.694,
-      "volume_ratio": 4.079,
-      "distance_to_resistance_pct": 1.584,
-      "volume_usdt_24h": 6349542.01,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "UUSDT",
-      "width_pct": 0.081,
-      "volume_ratio": 2.619,
-      "distance_to_resistance_pct": 0.023,
-      "volume_usdt_24h": 26574777.12,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "XAUTUSDT",
-      "width_pct": 1.67,
-      "volume_ratio": 2.467,
-      "distance_to_resistance_pct": 1.57,
-      "volume_usdt_24h": 10674852.69,
+      "symbol": "SPCXBUSDT",
+      "width_pct": 3.768,
+      "volume_ratio": 3.517,
+      "distance_to_resistance_pct": 1.664,
+      "volume_usdt_24h": 6349181.93,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -64,8 +19,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 42,
-      "candidates": 6,
+      "scanned": 41,
+      "candidates": 1,
       "failed_symbols": 0,
       "failure_details": []
     },
