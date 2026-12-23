@@ -1,104 +1,23 @@
 {
-  "updated_at": "2026-12-22T22:50:18.653457+00:00",
+  "updated_at": "2026-12-23T05:20:34.690281+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "PEPEUSDT",
-      "width_pct": 6.127,
-      "volume_ratio": 4.776,
-      "distance_to_resistance_pct": -0.246,
-      "volume_usdt_24h": 19767296.25,
+      "symbol": "RWUSDUSDT",
+      "width_pct": 0.05,
+      "volume_ratio": 5.542,
+      "distance_to_resistance_pct": 0.05,
+      "volume_usdt_24h": 5848143.65,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "AVAXUSDT",
-      "width_pct": 5.638,
-      "volume_ratio": 3.624,
-      "distance_to_resistance_pct": -1.316,
-      "volume_usdt_24h": 8094612.37,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "TAOUSDT",
-      "width_pct": 6.341,
-      "volume_ratio": 3.21,
-      "distance_to_resistance_pct": -1.296,
-      "volume_usdt_24h": 10896932.56,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "PUMPUSDT",
-      "width_pct": 8.18,
-      "volume_ratio": 2.78,
-      "distance_to_resistance_pct": -0.604,
-      "volume_usdt_24h": 8214262.49,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "BNBUSDT",
-      "width_pct": 5.923,
-      "volume_ratio": 2.712,
-      "distance_to_resistance_pct": -1.381,
-      "volume_usdt_24h": 52978051.9,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "INJUSDT",
-      "width_pct": 7.567,
-      "volume_ratio": 2.627,
-      "distance_to_resistance_pct": -0.294,
-      "volume_usdt_24h": 5538131.38,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "TRUMPUSDT",
-      "width_pct": 8.223,
-      "volume_ratio": 2.335,
-      "distance_to_resistance_pct": -1.344,
-      "volume_usdt_24h": 5044871.84,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "ENAUSDT",
-      "width_pct": 7.543,
-      "volume_ratio": 2.333,
-      "distance_to_resistance_pct": -0.081,
-      "volume_usdt_24h": 26115785.67,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "TRXUSDT",
-      "width_pct": 1.914,
-      "volume_ratio": 2.144,
-      "distance_to_resistance_pct": -0.356,
-      "volume_usdt_24h": 27027302.37,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "AAVEUSDT",
-      "width_pct": 6.164,
-      "volume_ratio": 1.929,
-      "distance_to_resistance_pct": -0.685,
-      "volume_usdt_24h": 5491164.58,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "LTCUSDT",
-      "width_pct": 6.251,
-      "volume_ratio": 1.682,
-      "distance_to_resistance_pct": 0.509,
-      "volume_usdt_24h": 12785189.64,
+      "symbol": "UUSDT",
+      "width_pct": 0.09,
+      "volume_ratio": 3.039,
+      "distance_to_resistance_pct": 0.06,
+      "volume_usdt_24h": 155031411.25,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -109,8 +28,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 46,
-      "candidates": 11,
+      "scanned": 48,
+      "candidates": 2,
       "failed_symbols": 0,
       "failure_details": []
     },
