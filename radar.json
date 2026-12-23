@@ -1,41 +1,14 @@
 {
-  "updated_at": "2026-12-23T13:21:06.742191+00:00",
+  "updated_at": "2026-12-23T22:41:37.251564+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "ASTERUSDT",
-      "width_pct": 6.475,
-      "volume_ratio": 6.059,
-      "distance_to_resistance_pct": -0.147,
-      "volume_usdt_24h": 5161171.82,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "RWUSDUSDT",
-      "width_pct": 0.09,
-      "volume_ratio": 5.953,
-      "distance_to_resistance_pct": 0.04,
-      "volume_usdt_24h": 7394744.71,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "TRUMPUSDT",
-      "width_pct": 9.126,
-      "volume_ratio": 2.032,
-      "distance_to_resistance_pct": 1.414,
-      "volume_usdt_24h": 6013698.85,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "UUSDT",
-      "width_pct": 0.09,
-      "volume_ratio": 1.79,
-      "distance_to_resistance_pct": 0.017,
-      "volume_usdt_24h": 169988607.87,
+      "symbol": "XPLUSDT",
+      "width_pct": 8.247,
+      "volume_ratio": 2.005,
+      "distance_to_resistance_pct": 1.064,
+      "volume_usdt_24h": 5480822.87,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -46,8 +19,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 47,
-      "candidates": 4,
+      "scanned": 48,
+      "candidates": 1,
       "failed_symbols": 0,
       "failure_details": []
     },
