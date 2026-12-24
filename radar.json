@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-23T22:41:37.251564+00:00",
+  "updated_at": "2026-12-24T05:26:30.515532+00:00",
   "status": "partial",
-  "candidates": [
-    {
-      "market": "Spot",
-      "symbol": "XPLUSDT",
-      "width_pct": 8.247,
-      "volume_ratio": 2.005,
-      "distance_to_resistance_pct": 1.064,
-      "volume_usdt_24h": 5480822.87,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    }
-  ],
+  "candidates": [],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -19,8 +9,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 48,
-      "candidates": 1,
+      "scanned": 40,
+      "candidates": 0,
       "failed_symbols": 0,
       "failure_details": []
     },
