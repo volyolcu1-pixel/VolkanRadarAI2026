@@ -1,53 +1,7 @@
 {
-  "updated_at": "2026-12-25T13:19:30.975449+00:00",
+  "updated_at": "2026-12-25T22:35:57.693748+00:00",
   "status": "partial",
-  "candidates": [
-    {
-      "market": "Spot",
-      "symbol": "PEPEUSDT",
-      "width_pct": 5.764,
-      "volume_ratio": 3.375,
-      "distance_to_resistance_pct": 1.966,
-      "volume_usdt_24h": 19416587.38,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "RWUSDUSDT",
-      "width_pct": 0.07,
-      "volume_ratio": 3.229,
-      "distance_to_resistance_pct": 0.0,
-      "volume_usdt_24h": 8574462.7,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "AAVEUSDT",
-      "width_pct": 7.935,
-      "volume_ratio": 1.99,
-      "distance_to_resistance_pct": 1.229,
-      "volume_usdt_24h": 6816208.6,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "XLMUSDT",
-      "width_pct": 4.417,
-      "volume_ratio": 1.794,
-      "distance_to_resistance_pct": 1.72,
-      "volume_usdt_24h": 7412034.08,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "SUIUSDT",
-      "width_pct": 6.21,
-      "volume_ratio": 1.522,
-      "distance_to_resistance_pct": 1.305,
-      "volume_usdt_24h": 14762518.25,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    }
-  ],
+  "candidates": [],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -55,8 +9,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 42,
-      "candidates": 5,
+      "scanned": 27,
+      "candidates": 0,
       "failed_symbols": 0,
       "failure_details": []
     },
