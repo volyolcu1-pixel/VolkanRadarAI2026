@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:35:57.693748+00:00",
+  "updated_at": "2026-12-26T05:07:37.654605+00:00",
   "status": "partial",
   "candidates": [],
   "errors": [
@@ -9,7 +9,7 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 27,
+      "scanned": 29,
       "candidates": 0,
       "failed_symbols": 0,
       "failure_details": []
