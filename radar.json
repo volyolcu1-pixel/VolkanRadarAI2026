@@ -1,7 +1,44 @@
 {
-  "updated_at": "2026-12-27T04:54:41.264191+00:00",
+  "updated_at": "2026-12-27T12:51:40.313581+00:00",
   "status": "partial",
-  "candidates": [],
+  "candidates": [
+    {
+      "market": "Spot",
+      "symbol": "UNIUSDT",
+      "width_pct": 7.321,
+      "volume_ratio": 2.112,
+      "distance_to_resistance_pct": 1.709,
+      "volume_usdt_24h": 14284192.2,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "RWUSDUSDT",
+      "width_pct": 0.03,
+      "volume_ratio": 1.712,
+      "distance_to_resistance_pct": 0.02,
+      "volume_usdt_24h": 7030283.29,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "ENAUSDT",
+      "width_pct": 3.92,
+      "volume_ratio": 1.663,
+      "distance_to_resistance_pct": 1.29,
+      "volume_usdt_24h": 10484349.66,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "LTCUSDT",
+      "width_pct": 2.489,
+      "volume_ratio": 1.635,
+      "distance_to_resistance_pct": 0.0,
+      "volume_usdt_24h": 7902985.2,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    }
+  ],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -9,8 +46,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 24,
-      "candidates": 0,
+      "scanned": 23,
+      "candidates": 4,
       "failed_symbols": 0,
       "failure_details": []
     },
