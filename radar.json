@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T21:58:18.801248+00:00",
+  "updated_at": "2026-12-28T05:24:14.217798+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "SOXLBUSDT",
-      "width_pct": 2.378,
-      "volume_ratio": 1.655,
-      "distance_to_resistance_pct": 1.162,
-      "volume_usdt_24h": 5640830.71,
+      "symbol": "XAUTUSDT",
+      "width_pct": 1.96,
+      "volume_ratio": 12.198,
+      "distance_to_resistance_pct": 1.148,
+      "volume_usdt_24h": 5429778.8,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -19,7 +19,7 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 24,
+      "scanned": 29,
       "candidates": 1,
       "failed_symbols": 0,
       "failure_details": []
