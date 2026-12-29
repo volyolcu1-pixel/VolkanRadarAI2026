@@ -1,89 +1,7 @@
 {
-  "updated_at": "2026-12-29T01:35:21.079085+00:00",
+  "updated_at": "2026-12-29T14:43:54.319866+00:00",
   "status": "partial",
-  "candidates": [
-    {
-      "market": "Spot",
-      "symbol": "SNDKBUSDT",
-      "width_pct": 7.041,
-      "volume_ratio": 5.542,
-      "distance_to_resistance_pct": 0.487,
-      "volume_usdt_24h": 14785030.12,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "TRUMPUSDT",
-      "width_pct": 7.792,
-      "volume_ratio": 4.992,
-      "distance_to_resistance_pct": 0.388,
-      "volume_usdt_24h": 5666860.15,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "AAVEUSDT",
-      "width_pct": 7.208,
-      "volume_ratio": 4.015,
-      "distance_to_resistance_pct": 1.028,
-      "volume_usdt_24h": 6890767.16,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "TRXUSDT",
-      "width_pct": 1.371,
-      "volume_ratio": 2.098,
-      "distance_to_resistance_pct": 0.663,
-      "volume_usdt_24h": 16108308.52,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "NVDABUSDT",
-      "width_pct": 4.079,
-      "volume_ratio": 2.068,
-      "distance_to_resistance_pct": 0.323,
-      "volume_usdt_24h": 24498400.32,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "BTCUSDT",
-      "width_pct": 3.608,
-      "volume_ratio": 1.997,
-      "distance_to_resistance_pct": 1.009,
-      "volume_usdt_24h": 1021398542.26,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "ZECUSDT",
-      "width_pct": 7.168,
-      "volume_ratio": 1.793,
-      "distance_to_resistance_pct": 1.406,
-      "volume_usdt_24h": 96667447.78,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "XAUTUSDT",
-      "width_pct": 1.651,
-      "volume_ratio": 1.736,
-      "distance_to_resistance_pct": 1.016,
-      "volume_usdt_24h": 8215857.25,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    },
-    {
-      "market": "Spot",
-      "symbol": "PAXGUSDT",
-      "width_pct": 1.544,
-      "volume_ratio": 1.618,
-      "distance_to_resistance_pct": 1.013,
-      "volume_usdt_24h": 7033918.97,
-      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
-    }
-  ],
+  "candidates": [],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -91,8 +9,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 41,
-      "candidates": 9,
+      "scanned": 38,
+      "candidates": 0,
       "failed_symbols": 0,
       "failure_details": []
     },
