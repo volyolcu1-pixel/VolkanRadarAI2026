@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-30T05:34:12.148777+00:00",
+  "updated_at": "2026-12-30T13:51:41.000013+00:00",
   "status": "partial",
-  "candidates": [],
+  "candidates": [
+    {
+      "market": "Spot",
+      "symbol": "WLDUSDT",
+      "width_pct": 8.915,
+      "volume_ratio": 4.118,
+      "distance_to_resistance_pct": 0.938,
+      "volume_usdt_24h": 16074473.61,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "UUSDT",
+      "width_pct": 0.03,
+      "volume_ratio": 2.156,
+      "distance_to_resistance_pct": 0.026,
+      "volume_usdt_24h": 18471010.28,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "ENAUSDT",
+      "width_pct": 8.779,
+      "volume_ratio": 1.989,
+      "distance_to_resistance_pct": 1.339,
+      "volume_usdt_24h": 26047203.91,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    }
+  ],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -9,8 +37,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 38,
-      "candidates": 0,
+      "scanned": 39,
+      "candidates": 3,
       "failed_symbols": 0,
       "failure_details": []
     },
