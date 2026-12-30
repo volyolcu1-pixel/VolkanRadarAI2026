@@ -1,32 +1,59 @@
 {
-  "updated_at": "2026-12-30T13:51:41.000013+00:00",
+  "updated_at": "2026-12-30T23:24:03.574609+00:00",
   "status": "partial",
   "candidates": [
     {
       "market": "Spot",
-      "symbol": "WLDUSDT",
-      "width_pct": 8.915,
-      "volume_ratio": 4.118,
-      "distance_to_resistance_pct": 0.938,
-      "volume_usdt_24h": 16074473.61,
+      "symbol": "SOLUSDT",
+      "width_pct": 4.093,
+      "volume_ratio": 2.063,
+      "distance_to_resistance_pct": 1.74,
+      "volume_usdt_24h": 119203153.6,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "UUSDT",
-      "width_pct": 0.03,
-      "volume_ratio": 2.156,
-      "distance_to_resistance_pct": 0.026,
-      "volume_usdt_24h": 18471010.28,
+      "symbol": "BNBUSDT",
+      "width_pct": 2.751,
+      "volume_ratio": 1.764,
+      "distance_to_resistance_pct": 0.302,
+      "volume_usdt_24h": 40413604.12,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     },
     {
       "market": "Spot",
-      "symbol": "ENAUSDT",
-      "width_pct": 8.779,
-      "volume_ratio": 1.989,
-      "distance_to_resistance_pct": 1.339,
-      "volume_usdt_24h": 26047203.91,
+      "symbol": "PEPEUSDT",
+      "width_pct": 4.37,
+      "volume_ratio": 1.736,
+      "distance_to_resistance_pct": 0.765,
+      "volume_usdt_24h": 12868891.1,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "GRAMUSDT",
+      "width_pct": 5.08,
+      "volume_ratio": 1.558,
+      "distance_to_resistance_pct": 1.431,
+      "volume_usdt_24h": 5102581.23,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "HYPEUSDT",
+      "width_pct": 3.328,
+      "volume_ratio": 1.537,
+      "distance_to_resistance_pct": 0.544,
+      "volume_usdt_24h": 71199618.63,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    },
+    {
+      "market": "Spot",
+      "symbol": "MSTRBUSDT",
+      "width_pct": 5.634,
+      "volume_ratio": 1.513,
+      "distance_to_resistance_pct": 1.803,
+      "volume_usdt_24h": 5839876.66,
       "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
     }
   ],
@@ -37,8 +64,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 39,
-      "candidates": 3,
+      "scanned": 40,
+      "candidates": 6,
       "failed_symbols": 0,
       "failure_details": []
     },
