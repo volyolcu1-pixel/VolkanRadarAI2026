@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-31T23:16:29.296134+00:00",
+  "updated_at": "2027-01-01T05:55:35.205062+00:00",
   "status": "partial",
-  "candidates": [],
+  "candidates": [
+    {
+      "market": "Spot",
+      "symbol": "UUSDT",
+      "width_pct": 0.013,
+      "volume_ratio": 1.999,
+      "distance_to_resistance_pct": 0.004,
+      "volume_usdt_24h": 26514067.07,
+      "risk_status": "Seed/Monitoring/delist kontrol edilmedi"
+    }
+  ],
   "errors": [
     "Futures taramasi basarisiz: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/exchangeInfo"
   ],
@@ -9,8 +19,8 @@
   "markets": {
     "Spot": {
       "status": "ok",
-      "scanned": 50,
-      "candidates": 0,
+      "scanned": 46,
+      "candidates": 1,
       "failed_symbols": 0,
       "failure_details": []
     },
